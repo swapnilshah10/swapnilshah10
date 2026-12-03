@@ -19,7 +19,7 @@ Backend Developer with 1.5+ years at JM Financial (BlinkX trading platform), bui
 
 <h3 align="left">Games I built (free, play in the browser):</h3>
 <ul>
-  <li>🎲♟️ <a href="https://dice.silentkillerop.me">Dice Chess</a>: chess where three dice pick which piece you may move; invite a friend and play online · <a href="https://github.com/swapnilshah10/dice-chess">source</a></li>
+  <li>🎲♟️ <a href="https://dicechess.silentkillerop.me">Dice Chess</a>: chess where three dice pick which piece you may move; invite a friend and play online · <a href="https://github.com/swapnilshah10/dice-chess">source</a></li>
   <li>⚛️ <a href="https://atomreaction.silentkillerop.me">Atom Reaction</a>: realtime multiplayer chain-reaction game · <a href="https://github.com/swapnilshah10/atomReaction">source</a></li>
   <li>❌⭕ <a href="https://ultimatetictactoe.silentkillerop.me">Ultimate Tic-Tac-Toe</a>: nine boards, one winner · <a href="https://github.com/swapnilshah10/UltimateTicTacToe">source</a></li>
 </ul>
